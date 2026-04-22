@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">opcoes</string>
+    <string name="configuracoes_icone_descricaon">Icone opcoes</string>
+    <string name="configuracoes_perfil_imagem">Profile Image</string>
+    <string name="settings_profile_image" />
+    <string name="settings_consent" />
+    <string name="settings_mobile_data" />
+    <string name="settings_text_size" />
+    <string name="sign_out" />
+    <string name="alert_title" />
+    <string name="alert_message" />
+    <string name="configuracoes_icone_descricao" />
+    <string name="payment_method" />
+    <string name="ok" />
+    <string name="cancel" />
+</resources>
